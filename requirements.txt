@@ -1,0 +1,6 @@
+langgraph>=0.2
+pandas>=2.0
+numpy>=1.26
+fastapi>=0.110
+uvicorn>=0.29
+# optional: yfinance (real prices), openai (LLM memo via OpenAI/Ollama)
